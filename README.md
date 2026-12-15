@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**Guedesc/Guedesc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou Guilherme Guedes 👋
 
-Here are some ideas to get you started:
+🎓 Estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Celso Lisboa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Estou construindo minha jornada na área de tecnologia, com interesse em desenvolvimento Back-end, APIs e análise de dados.
+
+## 🚀 Atualmente estudando
+
+- Python
+- Linguagem C
+- SQL e Banco de Dados
+- Git e GitHub
+- Desenvolvimento Back-end e APIs
+- Power BI e Looker Studio
+
+## 📊 Projetos e experiências
+
+- Desenvolvimento de dashboard de indicadores comerciais utilizando Power BI.
+- Construção de relatórios e visualizações de dados.
+- Projetos acadêmicos de programação e lógica computacional.
+
+## 🎯 Objetivo
+
+Conquistar minha primeira oportunidade profissional na área de tecnologia, desenvolver minhas habilidades e transformar conhecimento em soluções práticas.
+
+---
+
+📫 Vamos nos conectar!
