@@ -1,29 +1,29 @@
+# Guilherme Guedes
 
-# Olá! Eu sou Guilherme Guedes 👋
+**Estudante de Análise e Desenvolvimento de Sistemas | Back-end e Análise de Dados**
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Celso Lisboa.
+Estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Celso Lisboa, com interesse em desenvolvimento de software, programação Back-end, APIs e análise de dados.
 
-💻 Estou construindo minha jornada na área de tecnologia, com interesse em desenvolvimento Back-end, APIs e análise de dados.
+Atualmente, busco aprimorar meus conhecimentos por meio de projetos acadêmicos e experiências práticas, utilizando tecnologia para resolver problemas e otimizar processos.
 
-## 🚀 Atualmente estudando
+## Tecnologias e ferramentas
 
-- Python
-- Linguagem C
-- SQL e Banco de Dados
-- Git e GitHub
-- Desenvolvimento Back-end e APIs
-- Power BI e Looker Studio
+- **Programação:** Python e C
+- **Banco de Dados:** SQL
+- **Análise de Dados:** Power BI, Power Query e Looker Studio
+- **Ferramentas:** Git, GitHub e VS Code
 
-## 📊 Projetos e experiências
+## Projetos
 
-- Desenvolvimento de dashboard de indicadores comerciais utilizando Power BI.
-- Construção de relatórios e visualizações de dados.
-- Projetos acadêmicos de programação e lógica computacional.
+- **Business Intelligence:** Desenvolvimento de dashboards para acompanhamento de indicadores comerciais e análise de desempenho utilizando Power BI.
+- **Python:** Estudos e projetos acadêmicos envolvendo lógica de programação e manipulação de dados.
+- **Desenvolvimento de Software:** Projetos acadêmicos voltados à programação e resolução de problemas.
 
-## 🎯 Objetivo
+## Objetivo profissional
 
-Conquistar minha primeira oportunidade profissional na área de tecnologia, desenvolver minhas habilidades e transformar conhecimento em soluções práticas.
+Conquistar minha primeira oportunidade na área de tecnologia, com foco em Desenvolvimento Back-end ou Análise de Dados, aplicando meus conhecimentos e evoluindo continuamente como desenvolvedor.
 
----
+## Contato
 
-📫 Vamos nos conectar!
+- **E-mail:** g.guedes799@gmail.com
+- **Localização:** Rio de Janeiro, RJ
